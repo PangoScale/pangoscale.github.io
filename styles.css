@@ -138,6 +138,8 @@ section h2 {
 
 .dot.teal { background: var(--teal); }
 .dot.pink { background: var(--pink); }
+.dot.blue { background: var(--blue); }
+.dot.purple { background: var(--purple); }
 
 .about p, .contact p { color: var(--muted); max-width: 680px; }
 .about p + p { margin-top: 14px; }
